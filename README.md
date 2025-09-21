@@ -34,6 +34,7 @@ Lazy:
 ```lua
 {
   'lazymaniac/wttr.nvim',
+  event = 'VeryLazy',
   dependencies = {
     'nvim-lua/plenary.nvim',
     'MunifTanjim/nui.nvim',
@@ -135,7 +136,7 @@ opts = {
 }
 ```
 
-### My exmaple config
+### My example config
 
 ```lua
  {
@@ -172,7 +173,7 @@ opts = {
 ## Usage
 
 `wttr.nvim` starts a scheduler with periodic calls to `wttr.in`. Response is
-extracted and saved in 'text' field. Use this fieled in lualine or other place
+extracted and saved in 'text' field. Use this field in lualine or other place
 you want to display current weather.
 
 ## Integration with [`lualine`](https://github.com/nvim-lualine/lualine.nvim)
